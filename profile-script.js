@@ -1,7 +1,7 @@
 function fetchUserProfile(accessToken, context, callback) {
   request.get(
     {
-      url: 'https://api.photolok.net/oauth/userinfo',
+      url: 'https://api.photolok.net/connect/userinfo',
       headers: {
         'Authorization': 'Bearer ' + accessToken,
       }

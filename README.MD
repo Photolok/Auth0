@@ -15,9 +15,9 @@
 To configure the integration with Photolok, follow the steps below.
 
 1. In the Settings tab, set
-    * Authorization URL to `https://api.photolok.net/auth`
-    * Token URL to `https://api.photolok.net/token`
-    * Scope can be anything, typically `profile email`
+    * Authorization URL to `https://api.photolok.net/connect/authorize`
+    * Token URL to `https://api.photolok.net/connect/token`
+    * Scope to `openid profile email` (`openid` is required — without it Photolok does not issue an OIDC ID token)
     * Client ID and Client Secret to the values provided to you by Photolok support
 
 ## Create and enable connection in Auth0
